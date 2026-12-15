@@ -105,22 +105,21 @@ Ela pode fazer parte do plano de cuidado, mas **não substitui o diagnóstico**.
 
 Antes de qualquer protocolo, conte sobre **doenças, alergias, medicamentos, gestação ou amamentação**. Com essas informações, fica mais fácil saber o que é adequado para você.
 
-### E o implante capilar para homens?
+### Queda de cabelo em homens: como o tratamento pode ajudar
 
-O implante, chamado pelos médicos de **transplante capilar**, é uma **cirurgia**. Folículos de uma área mais resistente à calvície, em geral a parte de trás da cabeça, são levados para as regiões com falhas.
+Entradas aumentando, topo mais ralo ou o couro cabeludo aparecendo nas fotos. **Muitos homens só procuram ajuda quando a falha já está evidente**, mas dá para começar antes.
 
-Costuma ser considerado por **homens com calvície já avançada ou com entradas marcadas**, desde que exista uma boa área doadora. As duas técnicas mais conhecidas são:
+Na Central da Estética, o **tratamento para queda capilar** reúne cuidados direcionados ao couro cabeludo e aos fios. Ele busca:
 
-- **FUE:** os folículos são retirados um a um, o que tende a deixar cicatrizes pequenas e menos aparentes.
-- **FUT:** retira-se uma faixa de couro cabeludo para separar os folículos, o que deixa uma cicatriz linear.
+- **Cuidar do couro cabeludo**
+- **Auxiliar no controle da queda**
+- **Ajudar no cuidado e no fortalecimento dos cabelos**
 
-É normal que os fios transplantados **caiam nas primeiras semanas** e voltem a crescer aos poucos. O resultado costuma levar **cerca de um ano** para aparecer por completo.
+A sessão dura **cerca de 45 minutos** e não exige repouso. A quantidade de sessões é **definida após a avaliação individual**.
 
-O implante **não interrompe a calvície**: os fios que não foram transplantados podem continuar afinando, e o médico pode indicar um tratamento de manutenção.
+O tratamento **não é implante capilar**. O implante é uma cirurgia, feita por médico, que leva folículos para áreas com falhas, e o tratamento não cria fios onde os folículos já não existem.
 
-Como toda cirurgia, tem riscos, como **infecção, cicatrizes e fios que não pegam**. Deve ser feita por **médico habilitado**, em local adequado, depois de confirmar a causa da queda.
-
-A **terapia capilar não é implante** e não cria folículos onde eles já não existem. Na avaliação, dá para conversar sobre qual caminho faz sentido para o seu caso.
+Você encontra mais informações na página **Tratamento para queda capilar**, aqui no site.
 
 ### Como se preparar para a avaliação
 
