@@ -6,7 +6,7 @@ INSERT INTO public.blog_posts (id, title, slug, category, author, date, read_tim
  'Skincare & Dicas',
  'Central da Estética',
  '14 de Dezembro, 2026',
- '6 min de leitura',
+ '7 min de leitura',
  false,
  '/tratamento-queda-capilar.jpg',
  'Cabelo no ralo nem sempre é problema. Entenda o que é esperado, as causas mais comuns da queda, os sinais de alerta e como se preparar para a avaliação.',
@@ -104,6 +104,23 @@ A terapia capilar reúne cuidados feitos no couro cabeludo, com **ativos e tecno
 Ela pode fazer parte do plano de cuidado, mas **não substitui o diagnóstico**. Se a queda vem de uma alteração de saúde, essa causa também precisa ser tratada.
 
 Antes de qualquer protocolo, conte sobre **doenças, alergias, medicamentos, gestação ou amamentação**. Com essas informações, fica mais fácil saber o que é adequado para você.
+
+### E o implante capilar para homens?
+
+O implante, chamado pelos médicos de **transplante capilar**, é uma **cirurgia**. Folículos de uma área mais resistente à calvície, em geral a parte de trás da cabeça, são levados para as regiões com falhas.
+
+Costuma ser considerado por **homens com calvície já avançada ou com entradas marcadas**, desde que exista uma boa área doadora. As duas técnicas mais conhecidas são:
+
+- **FUE:** os folículos são retirados um a um, o que tende a deixar cicatrizes pequenas e menos aparentes.
+- **FUT:** retira-se uma faixa de couro cabeludo para separar os folículos, o que deixa uma cicatriz linear.
+
+É normal que os fios transplantados **caiam nas primeiras semanas** e voltem a crescer aos poucos. O resultado costuma levar **cerca de um ano** para aparecer por completo.
+
+O implante **não interrompe a calvície**: os fios que não foram transplantados podem continuar afinando, e o médico pode indicar um tratamento de manutenção.
+
+Como toda cirurgia, tem riscos, como **infecção, cicatrizes e fios que não pegam**. Deve ser feita por **médico habilitado**, em local adequado, depois de confirmar a causa da queda.
+
+A **terapia capilar não é implante** e não cria folículos onde eles já não existem. Na avaliação, dá para conversar sobre qual caminho faz sentido para o seu caso.
 
 ### Como se preparar para a avaliação
 
