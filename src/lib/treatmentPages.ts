@@ -87,6 +87,13 @@ export const TREATMENT_SEO_OVERRIDES: Record<string, TreatmentPageSeo> = {
     description:
       'Terapia capilar com ativos e tecnologia para queda de cabelo no Jardim Paulista, SP. Agende sua avaliação.',
   },
+  emiva: {
+    slug: 'emiva-radiofrequencia-microagulhada-sp',
+    title: 'EMIVA em SP: Radiofrequência Microagulhada | Central da Estética',
+    heading: 'EMIVA em São Paulo: radiofrequência microagulhada robótica',
+    description:
+      'EMIVA: radiofrequência microagulhada com LED para flacidez, rugas, poros, estrias e cicatrizes de acne no Jardim Paulista, SP. Agende sua avaliação.',
+  },
   massagens: {
     slug: 'drenagem-linfatica-sp',
     title: 'Drenagem Linfática e Massagens em SP | Central da Estética',
